@@ -177,13 +177,22 @@ img {
 /* ---------- Botões ---------- */
 
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   padding: 13px 26px;
   border-radius: 999px;
   font-weight: 600;
   font-size: 1rem;
   text-decoration: none;
   text-align: center;
+}
+
+.btn svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
 }
 
 .btn-whatsapp {
@@ -332,6 +341,7 @@ section h2 {
   margin-top: 4px;
   font-weight: 600;
   color: var(--white);
+  white-space: nowrap;
 }
 
 /* ---------- Responsivo ---------- */
@@ -375,6 +385,10 @@ section h2 {
 
   .site-nav a:not(.nav-cta) {
     display: none;
+  }
+
+  .site-footer p + p {
+    font-size: 0.8rem;
   }
 
   section {
