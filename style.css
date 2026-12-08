@@ -341,7 +341,6 @@ section h2 {
   margin-top: 4px;
   font-weight: 600;
   color: var(--white);
-  white-space: nowrap;
 }
 
 /* ---------- Responsivo ---------- */
@@ -385,10 +384,6 @@ section h2 {
 
   .site-nav a:not(.nav-cta) {
     display: none;
-  }
-
-  .site-footer p + p {
-    font-size: 0.8rem;
   }
 
   section {
